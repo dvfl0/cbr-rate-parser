@@ -2,3 +2,13 @@ venv/
 .venv/
 __pycache__/
 *.json
+algo/
+build/
+calculator/
+dist/
+flask_todo/
+game/
+images/
+lessons/
+phonebook_clean/
+sql/
